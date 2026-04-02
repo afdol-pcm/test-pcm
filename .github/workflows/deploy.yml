@@ -2,7 +2,7 @@ name: Deploy Microservices
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main ] # เมื่อมีการ push เข้า branch main
 
 jobs:
   deploy:
